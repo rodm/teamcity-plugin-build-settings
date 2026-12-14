@@ -49,7 +49,7 @@ sonarqube {
 teamcity {
     environments {
         register("teamcity") {
-            version = "2026.2"
+            version = "2026.3"
         }
     }
 }
