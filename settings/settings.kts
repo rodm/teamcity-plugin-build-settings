@@ -7,7 +7,7 @@ import extensions.configureRequirements
 import jetbrains.buildServer.configs.kotlin.project
 import jetbrains.buildServer.configs.kotlin.version
 
-version = "2026.2"
+version = "2026.3"
 
 project {
     params {
